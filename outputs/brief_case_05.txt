@@ -1,0 +1,36 @@
+=== CASE: case_05 ===
+
+--- INTAKE FORM ---
+Name: Jake
+Company: TBD
+What do you need: help with my business
+Goals: grow it
+Budget: not sure
+Timeline: asap
+Anything else: no
+
+--- GENERATED BRIEF ---
+**Client Brief**
+
+**1. Background**  
+The client, Jake, is seeking assistance related to his business operations. The specific company name and details have not been provided, indicating that it is still to be determined (TBD).
+
+**2. Primary Goals**  
+- Grow the business.
+
+**3. Key Challenges**  
+- The intake form does not specify any obstacles or pain points the client is currently facing.
+
+**4. Budget & Timeline**  
+- Budget is currently not defined; described as "not sure."  
+- Timeline is marked as "asap," indicating urgency but lacks precise deadlines.
+
+**5. Recommended Next Steps**  
+- Schedule an initial consultation to understand the business in more detail and define specific growth metrics.  
+- Prepare questions regarding the nature of the business and potential challenges to maximize the effectiveness of the first meeting.  
+- Discuss budgeting options to help the client articulate his financial parameters.
+
+**6. Flags for Human Review**  
+- The company name is marked as TBD; additional context about the business type is necessary.  
+- There is no clear definition of key challenges or pain points that need to be addressed, which may hinder tailored advice.  
+- The unspecified budget could complicate planning and recommendations.

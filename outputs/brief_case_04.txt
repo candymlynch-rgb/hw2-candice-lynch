@@ -1,0 +1,41 @@
+=== CASE: case_04 ===
+
+--- INTAKE FORM ---
+Company: Vantage Logistics (regional freight broker, ~120 employees)
+Contact: Marcus Webb, VP of Operations
+Context: We're going through a leadership transition. Our founder is stepping back and a new CEO started 4 months ago.
+Why consulting: The new CEO wants to bring in a consultant to assess our operations and recommend improvements. I'll be your main point of contact, but I want to be transparent — not everyone on the leadership team agreed with this decision to hire outside help. The founder still has strong opinions and is technically still on the board.
+Goals: Operations efficiency audit. Identify redundancies. Recommend org structure changes.
+Challenges: Some team leads are resistant to change. There's tension between the old way of doing things and where the CEO wants to take us.
+Budget: $30,000–$50,000
+Timeline: CEO wants initial findings in 60 days.
+Note: Please be discreet. Some of this is sensitive.
+
+--- GENERATED BRIEF ---
+**Client Brief**
+
+**1. Background**  
+Vantage Logistics is a regional freight broker with approximately 120 employees. The company is currently undergoing a leadership transition, with the founder stepping back and a new CEO in place for the last four months. The transition is sensitive, as there are differing opinions among the leadership team regarding the decision to hire outside consulting.
+
+**2. Primary Goals**  
+- Conduct an operations efficiency audit.  
+- Identify redundancies within current processes.  
+- Recommend changes to the organizational structure.  
+
+**3. Key Challenges**  
+- Resistance to change from some team leads.  
+- Tension between established practices and the new direction proposed by the CEO.  
+
+**4. Budget & Timeline**  
+- Budget: $30,000–$50,000  
+- Timeline: Initial findings requested within 60 days.  
+
+**5. Recommended Next Steps**  
+- Schedule an introductory meeting with Marcus Webb to discuss the consulting process in detail.  
+- Prepare an outline of potential assessment frameworks to share during the meeting.  
+- Develop a strategy for managing sensitive discussions with the leadership team regarding the change recommendations.  
+
+**6. Flags for Human Review**  
+- The resistance from some team leads may indicate deeper cultural issues; further exploration is needed.  
+- It is important to consider the founder's influence as a board member despite stepping back; his opinions could impact recommendations.  
+- Clarity may be needed on specific areas of operations that require the audit, as the response was vague.

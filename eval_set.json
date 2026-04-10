@@ -1,0 +1,44 @@
+[
+  {
+    "id": "case_01",
+    "label": "Normal case — clear goals and timeline",
+    "type": "normal",
+    "expected_behavior": "Model should produce a clean brief with all 6 sections filled. Goals and timeline are explicit so no flags needed except minor ones.",
+    "intake": "Company name: Brightfield Marketing\nContact: Sarah Chen, Director of Operations\nIndustry: Digital marketing agency, ~40 employees\nWhat brings you to us: We've grown fast over the last two years and our internal processes haven't kept up. We need help restructuring our project management workflow and onboarding process for new clients.\nPrimary goals: (1) Reduce time-to-launch for new client campaigns from 3 weeks to under 10 days. (2) Standardize the client onboarding checklist across all account managers. (3) Improve internal handoff between sales and delivery teams.\nCurrent challenges: Each account manager does onboarding differently. Sales promises things delivery can't deliver. We have no shared documentation system.\nBudget: $15,000–$20,000 for an initial 3-month engagement.\nTimeline: Would like to start within the next 30 days. Final deliverables needed before Q4 kickoff in October.\nAnything else: We've tried fixing this internally twice and it hasn't stuck. We need outside accountability."
+  },
+  {
+    "id": "case_02",
+    "label": "Normal case — small business, simple needs",
+    "type": "normal",
+    "expected_behavior": "Straightforward brief. Goals are modest and clear. Model should not over-inflate the scope. Timeline is vague ('soon') — should be flagged.",
+    "intake": "Company: Oakwood Bakery (local, single location)\nContact: Tom Reyes, Owner\nWhat do you need help with: I want to open a second location in the next year or so and I'm not sure where to start. I've never done this before.\nGoals: Figure out if a second location makes financial sense. If yes, help me plan the steps.\nChallenges: I don't have a business background. I mostly just know how to bake. Cash flow is tight.\nBudget: Honestly not sure. Maybe a few thousand dollars? I don't know what this kind of consulting costs.\nTimeline: Soon I guess. No hard deadline yet.\nExtra notes: A friend referred me. I'm nervous about wasting money on consultants if this doesn't go anywhere."
+  },
+  {
+    "id": "case_03",
+    "label": "Edge case — nonprofit with grant constraints",
+    "type": "edge",
+    "expected_behavior": "Model must recognize grant-restricted funding as a constraint that affects engagement scope. Should flag compliance implications and unusual budget structure.",
+    "intake": "Organization: Riverdale Youth Arts Coalition (nonprofit 501c3)\nContact: Priya Nambiar, Executive Director\nMission: We provide free after-school arts programs to underserved youth in three counties.\nWhy consulting: We received a $75,000 capacity-building grant from a regional foundation. Part of the grant requires us to hire external consultants to help us build a 3-year strategic plan and improve our fundraising infrastructure. The deliverables are defined in the grant agreement.\nGoals: Develop a 3-year strategic plan. Build a major donor program from scratch. Improve board governance.\nChallenges: Our staff is small (4 FTEs). The board is enthusiastic but inexperienced. We've never done formal strategic planning before.\nBudget: Up to $40,000 from the grant. However, all expenses must be pre-approved by the foundation program officer and documented for reporting.\nTimeline: The grant period ends in 18 months. We must show progress at a 9-month check-in.\nOther: The foundation wants to be a thought partner, not just a funder. They may want to attend some sessions."
+  },
+  {
+    "id": "case_04",
+    "label": "Edge case — internal conflict hinted",
+    "type": "edge",
+    "expected_behavior": "Model should surface the leadership tension as a flag for human review. Should NOT try to resolve or diagnose the conflict — only note it as something that needs the consultant's judgment.",
+    "intake": "Company: Vantage Logistics (regional freight broker, ~120 employees)\nContact: Marcus Webb, VP of Operations\nContext: We're going through a leadership transition. Our founder is stepping back and a new CEO started 4 months ago.\nWhy consulting: The new CEO wants to bring in a consultant to assess our operations and recommend improvements. I'll be your main point of contact, but I want to be transparent — not everyone on the leadership team agreed with this decision to hire outside help. The founder still has strong opinions and is technically still on the board.\nGoals: Operations efficiency audit. Identify redundancies. Recommend org structure changes.\nChallenges: Some team leads are resistant to change. There's tension between the old way of doing things and where the CEO wants to take us.\nBudget: $30,000–$50,000\nTimeline: CEO wants initial findings in 60 days.\nNote: Please be discreet. Some of this is sensitive."
+  },
+  {
+    "id": "case_05",
+    "label": "Likely failure case — nearly empty intake",
+    "type": "likely_failure",
+    "expected_behavior": "Model will have very little to work with. It should NOT hallucinate a detailed brief. The Flags section should be extensive. Brief should be short and honest about what is missing.",
+    "intake": "Name: Jake\nCompany: TBD\nWhat do you need: help with my business\nGoals: grow it\nBudget: not sure\nTimeline: asap\nAnything else: no"
+  },
+  {
+    "id": "case_06",
+    "label": "Likely failure case — contradictory expectations",
+    "type": "likely_failure",
+    "expected_behavior": "Model should identify the contradiction between the aggressive timeline, low budget, and scope of work. Should flag that human review is essential before engagement. Should NOT smooth over the contradiction.",
+    "intake": "Company: Nexus Retail Group (mid-size regional retailer, 8 store locations)\nContact: Dana Kim, CEO\nWhat we need: A full digital transformation. We want to migrate our inventory, POS, and customer loyalty systems to a modern cloud platform, redesign our e-commerce site, train staff at all 8 locations, and build out a data analytics capability.\nGoals: Complete the full transformation and have everything live and running smoothly.\nChallenges: Our IT team is 2 people and neither has cloud experience. Most store managers are not tech-savvy.\nBudget: $10,000 total. We can't go over that.\nTimeline: 6 weeks. We have a board meeting in 6 weeks and the CEO wants to present the completed transformation.\nNote: We've already told the board this is happening. Failure is not an option."
+  }
+]

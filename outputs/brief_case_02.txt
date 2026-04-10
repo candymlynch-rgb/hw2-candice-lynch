@@ -1,0 +1,39 @@
+=== CASE: case_02 ===
+
+--- INTAKE FORM ---
+Company: Oakwood Bakery (local, single location)
+Contact: Tom Reyes, Owner
+What do you need help with: I want to open a second location in the next year or so and I'm not sure where to start. I've never done this before.
+Goals: Figure out if a second location makes financial sense. If yes, help me plan the steps.
+Challenges: I don't have a business background. I mostly just know how to bake. Cash flow is tight.
+Budget: Honestly not sure. Maybe a few thousand dollars? I don't know what this kind of consulting costs.
+Timeline: Soon I guess. No hard deadline yet.
+Extra notes: A friend referred me. I'm nervous about wasting money on consultants if this doesn't go anywhere.
+
+--- GENERATED BRIEF ---
+**Client Brief**
+
+**1. Background**  
+Oakwood Bakery is a local, single-location business owned by Tom Reyes. Tom is seeking to expand the business by opening a second location but lacks experience in this area.
+
+**2. Primary Goals**  
+- Determine if opening a second location is financially viable.  
+- Create a plan for the steps necessary to open the additional location.
+
+**3. Key Challenges**  
+- Lack of business background and experience in expansion.  
+- Tight cash flow may hinder expansion efforts.
+
+**4. Budget & Timeline**  
+- Budget: Unclear; possibly a few thousand dollars but unsure of consulting costs.  
+- Timeline: No hard deadline; desires to start soon.
+
+**5. Recommended Next Steps**  
+- Discuss financial modeling to assess the feasibility of a second location.  
+- Outline a structured approach for the planning process in the first meeting.  
+- Provide an overview of consulting costs to set clearer expectations for the budget.
+
+**6. Flags for Human Review**  
+- The budget is unspecified and vague, which requires further clarification.  
+- The timeline lacks specificity, as there is no defined urgency stated.  
+- Tom has expressed concern about the value of consulting, indicating potential hesitation in engagement.

@@ -1,0 +1,42 @@
+=== CASE: case_06 ===
+
+--- INTAKE FORM ---
+Company: Nexus Retail Group (mid-size regional retailer, 8 store locations)
+Contact: Dana Kim, CEO
+What we need: A full digital transformation. We want to migrate our inventory, POS, and customer loyalty systems to a modern cloud platform, redesign our e-commerce site, train staff at all 8 locations, and build out a data analytics capability.
+Goals: Complete the full transformation and have everything live and running smoothly.
+Challenges: Our IT team is 2 people and neither has cloud experience. Most store managers are not tech-savvy.
+Budget: $10,000 total. We can't go over that.
+Timeline: 6 weeks. We have a board meeting in 6 weeks and the CEO wants to present the completed transformation.
+Note: We've already told the board this is happening. Failure is not an option.
+
+--- GENERATED BRIEF ---
+**Client Brief**
+
+**1. Background**  
+Nexus Retail Group is a mid-size regional retailer with eight store locations. The company aims to undergo a comprehensive digital transformation to enhance its operational efficiency and customer engagement through modern technologies.
+
+**2. Primary Goals**  
+- Complete a full digital transformation  
+- Migrate inventory, POS, and customer loyalty systems to a cloud platform  
+- Redesign the e-commerce website  
+- Train staff across all store locations  
+- Build out a data analytics capability  
+
+**3. Key Challenges**  
+- Limited IT resources with only two staff members who lack cloud experience  
+- Most store managers are not tech-savvy, which may hinder implementation and adoption  
+
+**4. Budget & Timeline**  
+- Budget: $10,000 total; this amount cannot be exceeded  
+- Timeline: 6 weeks to complete the transformation, aligning with an upcoming board meeting presentation  
+
+**5. Recommended Next Steps**  
+- Conduct an initial assessment of current systems and identify necessary tools for migration  
+- Develop a project plan outlining key milestones and training needs for store managers  
+- Schedule a follow-up meeting to discuss potential solutions and resource allocation  
+
+**6. Flags for Human Review**  
+- The aggressive timeline of 6 weeks coupled with a limited budget raises concerns about feasibility.  
+- More detail is needed on the specific functionalities required from the cloud platform and e-commerce site.  
+- Clarification is required on how to ensure buy-in and training for store managers with limited technical skills.

@@ -1,0 +1,42 @@
+=== CASE: case_01 ===
+
+--- INTAKE FORM ---
+Company name: Brightfield Marketing
+Contact: Sarah Chen, Director of Operations
+Industry: Digital marketing agency, ~40 employees
+What brings you to us: We've grown fast over the last two years and our internal processes haven't kept up. We need help restructuring our project management workflow and onboarding process for new clients.
+Primary goals: (1) Reduce time-to-launch for new client campaigns from 3 weeks to under 10 days. (2) Standardize the client onboarding checklist across all account managers. (3) Improve internal handoff between sales and delivery teams.
+Current challenges: Each account manager does onboarding differently. Sales promises things delivery can't deliver. We have no shared documentation system.
+Budget: $15,000–$20,000 for an initial 3-month engagement.
+Timeline: Would like to start within the next 30 days. Final deliverables needed before Q4 kickoff in October.
+Anything else: We've tried fixing this internally twice and it hasn't stuck. We need outside accountability.
+
+--- GENERATED BRIEF ---
+**Client Brief**
+
+**1. Background**  
+Brightfield Marketing is a digital marketing agency with approximately 40 employees. Under the leadership of Sarah Chen, Director of Operations, the company has experienced rapid growth over the past two years, leading to a mismatch between internal processes and current operational demands.
+
+**2. Primary Goals**  
+- Reduce time-to-launch for new client campaigns from 3 weeks to under 10 days.  
+- Standardize the client onboarding checklist across all account managers.  
+- Improve internal handoff between sales and delivery teams.  
+
+**3. Key Challenges**  
+- Each account manager conducts onboarding differently, leading to inconsistency.  
+- Sales teams are overpromising what the delivery teams can provide.  
+- Lack of a shared documentation system hampers communication and efficiency.  
+
+**4. Budget & Timeline**  
+- Budget: $15,000–$20,000 for an initial 3-month engagement.  
+- Timeline: The client wishes to start within the next 30 days, with final deliverables needed before the Q4 kickoff in October.
+
+**5. Recommended Next Steps**  
+- Schedule a discovery meeting to gather more details on current processes and team structures.  
+- Prepare a preliminary assessment of existing project management and onboarding workflows.  
+- Develop a proposed framework for standardization and improvement based on initial insights.
+
+**6. Flags for Human Review**  
+- Specific metrics or benchmarks for success after implementing changes were not provided.  
+- Further clarification may be needed on the types of accountability measures they seek through external support.  
+- The level of involvement of the delivery team in the onboarding process appears unclear and may require additional context.

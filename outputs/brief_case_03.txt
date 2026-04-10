@@ -1,0 +1,41 @@
+=== CASE: case_03 ===
+
+--- INTAKE FORM ---
+Organization: Riverdale Youth Arts Coalition (nonprofit 501c3)
+Contact: Priya Nambiar, Executive Director
+Mission: We provide free after-school arts programs to underserved youth in three counties.
+Why consulting: We received a $75,000 capacity-building grant from a regional foundation. Part of the grant requires us to hire external consultants to help us build a 3-year strategic plan and improve our fundraising infrastructure. The deliverables are defined in the grant agreement.
+Goals: Develop a 3-year strategic plan. Build a major donor program from scratch. Improve board governance.
+Challenges: Our staff is small (4 FTEs). The board is enthusiastic but inexperienced. We've never done formal strategic planning before.
+Budget: Up to $40,000 from the grant. However, all expenses must be pre-approved by the foundation program officer and documented for reporting.
+Timeline: The grant period ends in 18 months. We must show progress at a 9-month check-in.
+Other: The foundation wants to be a thought partner, not just a funder. They may want to attend some sessions.
+
+--- GENERATED BRIEF ---
+**Client Brief**
+
+**1. Background**  
+Riverdale Youth Arts Coalition is a nonprofit organization focused on providing free after-school arts programs for underserved youth across three counties. The organization is led by Priya Nambiar, the Executive Director.
+
+**2. Primary Goals**  
+- Develop a comprehensive 3-year strategic plan.  
+- Build a major donor program from scratch.  
+- Improve board governance and effectiveness.
+
+**3. Key Challenges**  
+- Limited staff capacity with only 4 full-time equivalents (FTEs).  
+- An enthusiastic but inexperienced board of directors.  
+- Lack of prior experience with formal strategic planning processes.
+
+**4. Budget & Timeline**  
+- Budget: Up to $40,000 from a capacity-building grant, with expenses requiring pre-approval from the foundation’s program officer.  
+- Timeline: The grant period spans 18 months, with progress required for a 9-month check-in. 
+
+**5. Recommended Next Steps**  
+- Schedule an initial consultation to clarify specific needs for the strategic plan and donor program.  
+- Prepare to discuss board governance structures and potential training opportunities.  
+- Gather preliminary data on current fundraising efforts for analysis.
+
+**6. Flags for Human Review**  
+- The documentation requirement for the foundation's program officer may impact flexibility in spending; confirm what qualifies for pre-approval.  
+- Vague details on what the foundation's involvement entails as a thought partner; clarify expectations and potential roles during the initial meeting.
