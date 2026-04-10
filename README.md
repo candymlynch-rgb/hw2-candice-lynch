@@ -41,7 +41,7 @@ hw2/
 ```
 
 ## Video Walkthrough
-[Add YouTube link here after recording]
+[(https://youtu.be/c2JMb6nGh0U)]
 
 ## Commit History Highlights
 1. Initial repo setup
